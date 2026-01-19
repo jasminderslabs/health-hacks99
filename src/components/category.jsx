@@ -1,6 +1,5 @@
 import { IoCheckmarkOutline } from "react-icons/io5"
 import { Link, useSearchParams } from "react-router-dom"
-// import { getVideos } from "../helper/getVideos";
 import { useContext, useEffect, useState } from "react";
 import { getArticles } from "../helper/getArticles";
 import { GlobalData } from "../context/global";
@@ -16,7 +15,7 @@ const Category = () => {
 
 
     const handleGetVideos = async () => {
-        // getVideos(id);
+
         setFetchData(await getArticles(id));
     }
     console.log(fetchedData.length)

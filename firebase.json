@@ -1,0 +1,11 @@
+{
+    "hosting": {
+        "site": "health-hacks99",
+        "public": "build",
+        "ignore": [
+            "firebase.json",
+            "**/.*",
+            "**/node_modules/**"
+        ]
+    }
+}
